@@ -1,1 +1,3 @@
-Welcome to the git-clase wiki!
+# git-clase
+***
+Welcome to the **git-clase** wiki!
